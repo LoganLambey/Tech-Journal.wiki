@@ -16,3 +16,10 @@ to deploy work stations and switches in packet tracer add from the bottom bar wi
 This lab had me pinging the default gateway and recording it with Wireshark to find out where the pings go and come from.
 
 To get a mac address you do ipconfig /all and its the physical address
+
+## Lab 3-1
+This lab had me pinging in linux kali and capturing it with wireshark.
+
+Important Commands for linux: Route, ifconfig, sudo ip -s -s neigh flush all
+
+
