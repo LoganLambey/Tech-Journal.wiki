@@ -6,3 +6,13 @@ Important Commands: tracert, ping, ipconfig, ipconfig/all, nslookup             
 
 Ethernet info                                                                                                                                           : 
  IPv4 Config- 10.0.17.14                                                                                                                                                            ,  Subnet Mask- 255.255.255.0                                                                                                                                                            ,  Default Gateway- 10.0.17.2                                                                                                                                                            ,  Physical Address- 00-50-56-A1-88-95                                                                                                                                                            ,  DNS Servers- 10.0.17.2
+
+##  Lab 2-1
+
+This lab I Used packet tracer to ping using virtual machines with different wires and pcs.
+to deploy work stations and switches in packet tracer add from the bottom bar with the icon that when hovered over says it. You can do the same with cables but to access the command line click on the computer then the desktop tab.
+
+## Lab 2-2
+This lab had me pinging the default gateway and recording it with Wireshark to find out where the pings go and come from.
+
+To get a mac address you do ipconfig /all and its the physical address
