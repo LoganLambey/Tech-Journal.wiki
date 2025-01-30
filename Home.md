@@ -22,4 +22,7 @@ This lab had me pinging in linux kali and capturing it with wireshark.
 
 Important Commands for linux: Route, ifconfig, sudo ip -s -s neigh flush all
 
+## Lab 3-2
+In this lab we pinged and checked mac addresses for google and the person next to me.
+
 
