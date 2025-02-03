@@ -25,4 +25,9 @@ Important Commands for linux: Route, ifconfig, sudo ip -s -s neigh flush all
 ## Lab 3-2
 In this lab we pinged and checked mac addresses for google and the person next to me.
 
+## Lab 4-1
+This lab had me using packet tracer to ping different computers on a switch and find their mac address.
+
+Useful Info: Use show mac-address-table into switch, Use enable before using show, make sure to ping all computers to have them show up on the table.
+
 
