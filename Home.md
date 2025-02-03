@@ -30,4 +30,10 @@ This lab had me using packet tracer to ping different computers on a switch and 
 
 Useful Info: Use show mac-address-table into switch, Use enable before using show, make sure to ping all computers to have them show up on the table.
 
+## Lab 4-2
+
+This lab had me tracking how a packet goes between the switch and pc through the simulation feature
+
+Important Info: To set up gateway address on PC's click on settings and insert it into default gateway. To set the IP and subnet mask on a switch you go to the config of where the interface is coming from for example PC0 is from ethernet 0/1 and you can insert the IP and subnet mask in there. To enter Simulation Mode click on the bottom right with simulation and then if you want to filter press show all/none and then edit filters and enable what you want.
+
 
