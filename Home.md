@@ -36,4 +36,9 @@ This lab had me tracking how a packet goes between the switch and pc through the
 
 Important Info: To set up gateway address on PC's click on settings and insert it into default gateway. To set the IP and subnet mask on a switch you go to the config of where the interface is coming from for example PC0 is from ethernet 0/1 and you can insert the IP and subnet mask in there. To enter Simulation Mode click on the bottom right with simulation and then if you want to filter press show all/none and then edit filters and enable what you want.
 
+## Lab 4-3
+In this lab we were tracking packets for when you either ping through a router or access an html file of a specific IP.
+
+Important Info: To save IP info for a router save NVRAM, MAKE SURE TO TURN ON ROUTER WHEN USING, Simulation mode can show what layer the packet is at and can show when its HTML or other forms.
+
 
