@@ -41,4 +41,8 @@ In this lab we were tracking packets for when you either ping through a router o
 
 Important Info: To save IP info for a router save NVRAM, MAKE SURE TO TURN ON ROUTER WHEN USING, Simulation mode can show what layer the packet is at and can show when its HTML or other forms.
 
+## Lab 5-1
+In this lab we made a network then used a sniffer to inspect packets
+
+Important Info: When assigning a router assign the default gateway within the ip area. Using a sniffer you connect it with copper straight through and cross over and after it should get gui input. Assigning ip use something like 192.168.y.x for computer. Default gateway should be similar.
 
