@@ -25,6 +25,8 @@ Important Commands for linux: Route, ifconfig, sudo ip -s -s neigh flush all
 ## Lab 3-2
 In this lab we pinged and checked mac addresses for google and the person next to me.
 
+If there is issues with it working it could be because of the firewall on the network
+
 ## Lab 4-1
 This lab had me using packet tracer to ping different computers on a switch and find their mac address.
 
@@ -45,4 +47,6 @@ Important Info: To save IP info for a router save NVRAM, MAKE SURE TO TURN ON RO
 In this lab we made a network then used a sniffer to inspect packets
 
 Important Info: When assigning a router assign the default gateway within the ip area. Using a sniffer you connect it with copper straight through and cross over and after it should get gui input. Assigning ip use something like 192.168.y.x for computer. Default gateway should be similar.
+
+
 
