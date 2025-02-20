@@ -48,5 +48,8 @@ In this lab we made a network then used a sniffer to inspect packets
 
 Important Info: When assigning a router assign the default gateway within the ip area. Using a sniffer you connect it with copper straight through and cross over and after it should get gui input. Assigning ip use something like 192.168.y.x for computer. Default gateway should be similar.
 
+## Lab 6-1
+In this lab we got out Ip and subnet mask to get information with binary and bitwise.
 
+for binary just use a converter or just convert from memory. For the network id do a bitwise between the IP in binary and the Subnet Mask in binary for the Host id its the inverse of the subnet mask. The first host id is the network id + 1. The last host id uses the broadcast address -1. Broadcast Address is setting host bits to 1 for binary then converting back to decimal.
 
