@@ -53,3 +53,9 @@ In this lab we got out Ip and subnet mask to get information with binary and bit
 
 for binary just use a converter or just convert from memory. For the network id do a bitwise between the IP in binary and the Subnet Mask in binary for the Host id its the inverse of the subnet mask. The first host id is the network id + 1. The last host id uses the broadcast address -1. Broadcast Address is setting host bits to 1 for binary then converting back to decimal.
 
+## Lab 6-3
+
+This lab we set up serial networks and had specific subnets that allow routers to communicate with each other.
+
+To use rip you go into the config and then go over to cli and type version 2. Then you can write the network into the text box then add network. For serial connections you use serial DCE wire and make sure the subnet mask is different then the other because in this lab it was /27 for our pcs but /30 for the serial. PDU the mail icon is also very helpful and will be useful for later labs.
+
