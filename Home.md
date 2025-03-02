@@ -59,3 +59,8 @@ This lab we set up serial networks and had specific subnets that allow routers t
 
 To use rip you go into the config and then go over to cli and type version 2. Then you can write the network into the text box then add network. For serial connections you use serial DCE wire and make sure the subnet mask is different then the other because in this lab it was /27 for our pcs but /30 for the serial. PDU the mail icon is also very helpful and will be useful for later labs.
 
+## Lab 7-1
+
+This lab we set up a network with two routers and five branches.
+
+make sure to use the third ethernet to drag a GLC-T into bottom right area on top left. When trying to ping between devices fast forward a bit between because if not the ping has problems. Make sure when calculating the CIDR account for the number of members needed and double check it because it became an issue later. When setting the ip for routers dont use network address use the first usable host and use first usable host for the default gateway on connected devices. then do the first known address plus one and keep doing for each devices ip.
