@@ -64,3 +64,9 @@ To use rip you go into the config and then go over to cli and type version 2. Th
 This lab we set up a network with two routers and five branches.
 
 make sure to use the third ethernet to drag a GLC-T into bottom right area on top left. When trying to ping between devices fast forward a bit between because if not the ping has problems. Make sure when calculating the CIDR account for the number of members needed and double check it because it became an issue later. When setting the ip for routers dont use network address use the first usable host and use first usable host for the default gateway on connected devices. then do the first known address plus one and keep doing for each devices ip.
+
+## Lab 10-1
+
+This lab we set up dynamic routing and checked out rip and packet details for each device
+
+When setting up rip use version 2 by typing into the cli and then if you want to see ip routes type exit and exit then show ip routes. When you want to check where the hop is going you can use the simulation and check the pdu information button of the packet for when it is going from one to the other.
