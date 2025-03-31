@@ -70,3 +70,8 @@ make sure to use the third ethernet to drag a GLC-T into bottom right area on to
 This lab we set up dynamic routing and checked out rip and packet details for each device
 
 When setting up rip use version 2 by typing into the cli and then if you want to see ip routes type exit and exit then show ip routes. When you want to check where the hop is going you can use the simulation and check the pdu information button of the packet for when it is going from one to the other.
+
+## Lab 10-2
+In this lab we set up RIP routes and ips on computers.
+
+when setting up rips make sure to make it version 2 and use cli to set network by typing network ip. I had some problems with pinging make sure to do it in the command prompt of the computer because PDU's dont always work. When setting up rip make sure to add all connecting networks to the RIP or there will be problems with the serial.
