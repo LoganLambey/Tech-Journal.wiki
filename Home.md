@@ -81,3 +81,15 @@ In this lab we set up WLAN to make it so pcs can ping only those on their LAN
 
 To set up WLAN on a switch make sure to add WLAN with a name and number and set the ports for each pc connected as a access port with their specified LAN 
 to set up the connection between multiple switches set the gigabit ethernet to trunk and connect with copper crossover with each switch.
+
+## Lab 11-2
+In this lab we set up a router to make it so WLANs could communicate with each other
+
+When setting up the new router give it the same WLAN setup as the switches that had been done with the previous lab.
+
+Instructions to fix problems = to fix this, go to the CLI in packet tracer and type exit until you see Router#. If you see Router> you have typed one too many exits and you need to type enable to get back to privilege mode. 
+config t
+interface FastEthernet0/0.10
+no encapsulation dot1Q 10 native
+encapsulation dot1Q 10
+ip address 192.168.10.1 255.255.255.0
