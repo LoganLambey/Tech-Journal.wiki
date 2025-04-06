@@ -75,3 +75,9 @@ When setting up rip use version 2 by typing into the cli and then if you want to
 In this lab we set up RIP routes and ips on computers.
 
 when setting up rips make sure to make it version 2 and use cli to set network by typing network ip. I had some problems with pinging make sure to do it in the command prompt of the computer because PDU's dont always work. When setting up rip make sure to add all connecting networks to the RIP or there will be problems with the serial.
+
+## Lab 11-1
+In this lab we set up WLAN to make it so pcs can ping only those on their LAN
+
+To set up WLAN on a switch make sure to add WLAN with a name and number and set the ports for each pc connected as a access port with their specified LAN 
+to set up the connection between multiple switches set the gigabit ethernet to trunk and connect with copper crossover with each switch.
